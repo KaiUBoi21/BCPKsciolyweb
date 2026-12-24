@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>BASIS Cedar Park Science Olympiad</title>
-  <meta name="description" content="The unofficial website of the BASIS Cedar Park Science Olympiad team. 2027 BCP Winter Invitational: January 9, 2027, Division B and Division C.">
+  <meta name="description" content="Find your team at the 2027 BCP Winter Invitational. Division C competes January 9 and Division B on January 16. The unofficial BASIS Cedar Park Science Olympiad website.">
   <link rel="icon" href="images/invitational.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,49 +16,143 @@
 
   <header class="masthead">
     <div class="ears">
-      <p>&ldquo;Unofficial&rdquo; BCP Scioly website</p>
-      <p class="ears-right">2026&ndash;2027 Season</p>
+      <p>Cedar Park, Texas</p>
+      <p>2026&ndash;2027 Season</p>
     </div>
     <h1 class="nameplate"><a href="./">BASIS Cedar Park Science Olympiad</a></h1>
     <nav class="folio" aria-label="Sections">
-      <p class="countdown" id="countdown">Invitational: Saturday, Jan. 9, 2027</p>
+      <p class="countdown">
+        <svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></svg>
+        <span id="countdown">Jan. 9 &amp; 16, 2027</span>
+      </p>
       <ul>
         <li><a href="#invitational">Invitational</a></li>
-        <li><a href="#division-b">Division B</a></li>
-        <li><a href="#division-c">Division C</a></li>
-        <li><a href="#about">About Us</a></li>
-        <li><a href="mailto:bcpscioly@gmail.com">Contact Us</a></li>
+        <li><a href="#roster">Team roster</a></li>
+        <li><a href="#news">Team news</a></li>
+        <li><a href="#about">About us</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
     <section class="lead" id="invitational" aria-labelledby="invitational-head">
-      <header class="lead-head">
-        <h2 id="invitational-head">BCP Winter Invitational returns Jan.&nbsp;9</h2>
-        <p class="deck">Our 2nd annual in-person tournament opens to Division B and Division C</p>
-      </header>
-      <div class="columns">
-        <p class="dropcap">Welcome to the 2027 BCP Winter Invitational, our second annual in-person tournament for the 2026/2027 Science Olympiad season.</p>
-        <p><strong>New this year:</strong> the invitational is open to both Division B and Division C teams.</p>
-        <p>The tournament will be held in person on Saturday, January 9, 2027. Coaches can register their teams through the registration form.</p>
-        <p>For questions about the tournament, email <a href="mailto:bcpscioly@gmail.com">bcpscioly@gmail.com</a>.</p>
+      <div>
+        <h2 id="invitational-head">2027 Winter Invitational</h2>
+        <p>Join us for our second annual in-person tournament. <a href="#roster-c">Division C</a> competes on <strong>January 9</strong> and <a href="#roster-b">Division B</a> on <strong>January 16</strong>.</p>
       </div>
-
-      <aside class="details" aria-labelledby="details-head">
-        <img class="seal" src="images/invitational.png" alt="BASIS Cedar Park Science Olympiad logo" width="512" height="512">
-        <h3 id="details-head">Tournament details</h3>
-        <dl>
-          <div><dt>Date</dt><dd>Saturday, Jan. 9, 2027</dd></div>
-          <div><dt>Format</dt><dd>In person</dd></div>
-          <div><dt>Divisions</dt><dd>Division B and Division C</dd></div>
-        </dl>
-        <a class="register" href="https://app.smartsheet.com/b/publish?EQBCT=cf9c8fb5611f40f4a862bc36cc675d06" target="_blank" rel="noopener">Register your teams</a>
-        <p class="register-note">Opens the registration form on Smartsheet</p>
-      </aside>
+      <a class="register" href="https://app.smartsheet.com/b/publish?EQBCT=cf9c8fb5611f40f4a862bc36cc675d06" target="_blank" rel="noopener">Register your teams <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
     </section>
 
-    <section class="results" aria-label="Team results">
+    <section id="roster" aria-labelledby="roster-head">
+      <header class="roster-head">
+        <h2 id="roster-head">Competition roster</h2>
+        <span id="team-count" role="status">60 teams</span>
+        <label class="search" hidden>
+          <svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+          <input type="search" aria-label="Search by school, team name or number" placeholder="Search teams">
+        </label>
+      </header>
+      <div class="boards">
+        <section class="board" id="roster-c" aria-labelledby="teams-C">
+          <header>
+            <h3 id="teams-C">Division C</h3>
+            <span>24 teams</span>
+            <time datetime="2027-01-09">Sat, Jan 9</time>
+          </header>
+          <table aria-labelledby="teams-C">
+            <thead>
+              <tr><th scope="col">Team #</th><th scope="col">School</th><th scope="col">Team name</th></tr>
+            </thead>
+            <tbody id="entries-C">
+              <tr><th scope="row">C01</th><td>NYOS Charter School</td><td>A</td></tr>
+              <tr><th scope="row">C02</th><td>North Austin Science Alliance</td><td>A</td></tr>
+              <tr><th scope="row">C03</th><td>Griffin HS School</td><td>A</td></tr>
+              <tr><th scope="row">C04</th><td>Gilmer High School</td><td>A</td></tr>
+              <tr><th scope="row">C05</th><td>AAH Science Team</td><td>A</td></tr>
+              <tr><th scope="row">C06</th><td>Cedar Park High School</td><td>A</td></tr>
+              <tr><th scope="row">C07</th><td>Rouse High School</td><td>A</td></tr>
+              <tr><th scope="row">C08</th><td>Rouse High School</td><td>B</td></tr>
+              <tr><th scope="row">C09</th><td>Cedar Ridge High School</td><td>A</td></tr>
+              <tr><th scope="row">C10</th><td>Vista Ridge High School</td><td>A</td></tr>
+              <tr><th scope="row">C11</th><td>Vista Ridge High School</td><td>B</td></tr>
+              <tr><th scope="row">C12</th><td>Langham Creek High School</td><td>A</td></tr>
+              <tr><th scope="row">C13</th><td>John B Connally High School</td><td>A</td></tr>
+              <tr><th scope="row">C14</th><td>John B Connally High School</td><td>B</td></tr>
+              <tr><th scope="row">C15</th><td>Bellville High School</td><td>Six</td></tr>
+              <tr><th scope="row">C16</th><td>Bellville High School</td><td>Seven</td></tr>
+              <tr><th scope="row">C17</th><td>Cypress Ranch High School</td><td>A</td></tr>
+              <tr><th scope="row">C18</th><td>Cypress Ranch High School</td><td>B</td></tr>
+              <tr><th scope="row">C19</th><td>Lake Travis High School</td><td>A</td></tr>
+              <tr><th scope="row">C20</th><td>Roosevelt High School</td><td>Red</td></tr>
+              <tr><th scope="row">C21</th><td>Roosevelt High School</td><td>Blue</td></tr>
+              <tr><th scope="row">C22</th><td>Tompkins High School</td><td>Fish</td></tr>
+              <tr><th scope="row">C23</th><td>Tompkins High School</td><td>Chicken</td></tr>
+              <tr><th scope="row">C24</th><td>Glen High School</td><td>A</td></tr>
+            </tbody>
+          </table>
+          <p class="no-match" hidden>No matching teams in Division C.</p>
+        </section>
+
+        <section class="board" id="roster-b" aria-labelledby="teams-B">
+          <header>
+            <h3 id="teams-B">Division B</h3>
+            <span>36 teams</span>
+            <time datetime="2027-01-16">Sat, Jan 16</time>
+          </header>
+          <table aria-labelledby="teams-B">
+            <thead>
+              <tr><th scope="col">Team #</th><th scope="col">School</th><th scope="col">Team name</th></tr>
+            </thead>
+            <tbody id="entries-B">
+              <tr><th scope="row">B01</th><td>Harmony School of Excellence-Katy M/H</td><td>A</td></tr>
+              <tr><th scope="row">B02</th><td>Smith Middle School</td><td>A</td></tr>
+              <tr><th scope="row">B03</th><td>Smith Middle School</td><td>B</td></tr>
+              <tr><th scope="row">B04</th><td>Henry Middle School</td><td>A</td></tr>
+              <tr><th scope="row">B05</th><td>Harmony School of Endeavor</td><td>A</td></tr>
+              <tr><th scope="row">B06</th><td>AAH Science Team</td><td>A</td></tr>
+              <tr><th scope="row">B07</th><td>Wiley Middle School</td><td>A</td></tr>
+              <tr><th scope="row">B08</th><td>Wiley Middle School</td><td>B</td></tr>
+              <tr><th scope="row">B09</th><td>WoodCreek Junior High</td><td>Alpha</td></tr>
+              <tr><th scope="row">B10</th><td>WoodCreek Junior High</td><td>Beta</td></tr>
+              <tr><th scope="row">B11</th><td>Westridge Middle School</td><td>A</td></tr>
+              <tr><th scope="row">B12</th><td>Westridge Middle School</td><td>B</td></tr>
+              <tr><th scope="row">B13</th><td>Kennedy Middle School</td><td>A</td></tr>
+              <tr><th scope="row">B14</th><td>Alamo Heights Junior School</td><td>A</td></tr>
+              <tr><th scope="row">B15</th><td>Alamo Heights Junior School</td><td>B</td></tr>
+              <tr><th scope="row">B16</th><td>Alamo Heights Junior School</td><td>C</td></tr>
+              <tr><th scope="row">B17</th><td>North Austin Science Alliance</td><td>A</td></tr>
+              <tr><th scope="row">B18</th><td>North Austin Science Alliance</td><td>B</td></tr>
+              <tr><th scope="row">B19</th><td>BASIS Pflugerville</td><td>A</td></tr>
+              <tr><th scope="row">B20</th><td>BASIS Pflugerville</td><td>B</td></tr>
+              <tr><th scope="row">B21</th><td>Wellborn Middle School</td><td>A</td></tr>
+              <tr><th scope="row">B22</th><td>Canyon Ridge Middle School</td><td>A</td></tr>
+              <tr><th scope="row">B23</th><td>Canyon Ridge Middle School</td><td>B</td></tr>
+              <tr><th scope="row">B24</th><td>Pearson Ranch Middle School</td><td>A</td></tr>
+              <tr><th scope="row">B25</th><td>Pearson Ranch Middle School</td><td>B</td></tr>
+              <tr><th scope="row">B26</th><td>Pearson Ranch Middle School</td><td>C</td></tr>
+              <tr><th scope="row">B27</th><td>Sartartia MS</td><td>A</td></tr>
+              <tr><th scope="row">B28</th><td>Sartartia MS</td><td>B</td></tr>
+              <tr><th scope="row">B29</th><td>Sartartia MS</td><td>C</td></tr>
+              <tr><th scope="row">B30</th><td>Glasgow Middle School</td><td>A</td></tr>
+              <tr><th scope="row">B31</th><td>Glasgow Middle School</td><td>B</td></tr>
+              <tr><th scope="row">B32</th><td>Glasgow Middle School</td><td>C</td></tr>
+              <tr><th scope="row">B33</th><td>BASIS Cedar Park</td><td>Photon</td></tr>
+              <tr><th scope="row">B34</th><td>BASIS Cedar Park</td><td>Boson</td></tr>
+              <tr><th scope="row">B35</th><td>Quail Valley</td><td>A</td></tr>
+              <tr><th scope="row">B36</th><td>Quail Valley</td><td>B</td></tr>
+            </tbody>
+          </table>
+          <p class="no-match" hidden>No matching teams in Division B.</p>
+        </section>
+      </div>
+      <button class="expand" type="button" aria-controls="entries-C entries-B" aria-expanded="false" hidden>
+        <span>View full roster</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg>
+      </button>
+    </section>
+
+    <section class="results" id="news" aria-label="Team news">
       <article class="story" id="division-b" aria-labelledby="division-b-head">
         <figure class="photo">
           <img src="images/nationals-div-b-2025.jpg" alt="The BCP Division B team on stage at the National Tournament in Nebraska, wearing medals and holding up a trophy." width="618" height="450">
@@ -73,8 +167,8 @@
           <img src="images/state-div-c-2025.jpg" alt="The BCP Division C State team, about twenty students in green team shirts, posed outdoors in front of a football stadium." width="2000" height="1333">
           <figcaption>The 2024/2025 BCP State Team, Division C.</figcaption>
         </figure>
-        <h2 id="division-c-head">Division C sends its team to State</h2>
-        <p>The 2024/2025 BCP Division C team competed at the State tournament.</p>
+        <h2 id="division-c-head">Division C places 5th at Texas State</h2>
+        <p>BASIS Cedar Park finished the 2025–2026 season as one of the top five Division C Science Olympiad teams in Texas.</p>
       </article>
     </section>
 
@@ -82,7 +176,7 @@
       <article id="about" aria-labelledby="about-head">
         <h2 id="about-head">About us</h2>
         <p>From a trailblazing debut on the National stage and a #3 Southern California title in Division B, to skyrocketing into the 5th spot at the Texas State tournament in Division C, BASIS Cedar Park is proof of what youth, grit, and determination can achieve.</p>
-        <p>We are a proud community of students with a relentless passion for science, learning, and pushing past our limits. Together, we compete among giants&mdash;and win.</p>
+        <p>We are a proud community of students with a relentless passion for science, learning, and pushing past our limits. Together, we compete among giants and win.</p>
       </article>
       <article id="contact" aria-labelledby="contact-head">
         <h2 id="contact-head">Contact us</h2>
@@ -93,6 +187,7 @@
   </main>
 
   <footer class="colophon">
+    <img class="seal" src="images/invitational.png" alt="BASIS Cedar Park Science Olympiad logo" width="512" height="512">
     <p class="colophon-name">BASIS Cedar Park Science Olympiad</p>
     <p>&ldquo;Unofficial&rdquo; BCP Scioly website &middot; <a href="mailto:bcpscioly@gmail.com">bcpscioly@gmail.com</a></p>
   </footer>
